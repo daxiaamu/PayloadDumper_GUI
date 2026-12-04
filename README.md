@@ -3,6 +3,10 @@
 原生 Win32 C 图形界面，不需要 Python、Tk、.NET 或额外安装运行库。
 支持 Windows 7 SP1 及以上；已在当前 Windows 电脑验证，旧系统尚未实机测试。
 
+## 软件截图
+
+![Payload Dumper 软件界面](assets/screenshot.png)
+
 ## 运行
 
 双击项目根目录的 `PayloadDumperGUI.exe`（64 位），或选择对应便携包：
