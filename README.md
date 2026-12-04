@@ -5,7 +5,7 @@
 
 ## 软件截图
 
-![Payload Dumper 软件界面](assets/screenshot.png)
+![Payload Dumper 软件界面](assets/screenshot-v1.0.6.png)
 
 ## 运行
 
